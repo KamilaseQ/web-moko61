@@ -47,12 +47,11 @@ const packages: Package[] = [
       "Editorialowe prezentacje wybranych modeli i kolekcji",
       "Duża baza tematów, których naprawdę szukają klienci",
       "Historie projektantów, premier, klientów i zespołu",
-      "Treści budujące widoczność w Google i odpowiedziach AI",
-      "Możliwość samodzielnego dodawania kolejnych materiałów",
+      "Strona pisana pod rekomendacje ChatGPT, Gemini i Google AI",
       "Wiedza o pytaniach i markach, które przyciągają wartościowych klientów",
     ],
     result:
-      "MOKO 61 zyskuje więcej konkretnych powodów, by pojawiać się jako źródło lub rekomendacja przy pytaniach o niszowe oprawki i eksperckie usługi.",
+      "Zwiększamy szansę, że ChatGPT, Gemini i Google AI z czasem wskażą MOKO 61 przy pytaniach o niszowe oprawki, konkretne marki i eksperckie usługi.",
     cta: "Buduję markę pierwszego wyboru",
     tone: "recommended",
     note: "Wybrane produkty — bez pełnego katalogu na tym etapie.",
@@ -90,9 +89,8 @@ const comparison = [
   ["Podstrony wybranych marek", false, true, true],
   ["Prezentacje wybranych produktów", false, true, true],
   ["Duża baza stron tematycznych", false, true, true],
-  ["Widoczność w Google i odpowiedziach AI", false, true, true],
+  ["Strona przygotowana pod rekomendacje AI", false, true, true],
   ["Historie i materiały eksperckie", false, true, true],
-  ["Samodzielne dodawanie treści", false, true, true],
   ["Pełny katalog produktów", false, false, true],
   ["Zawężanie i przeglądanie kolekcji", false, false, true],
   ["Dostępność w konkretnym salonie", false, false, true],
@@ -110,13 +108,10 @@ const authorityQueries = [
 
 const topicTags = [
   "Niszowe oprawki",
+  "Marki i projektanci",
   "Limitowane kolekcje",
-  "Okulary bez logo",
-  "Soczewki progresywne",
-  "Barwienia i fotochromy",
-  "Materiały i jakość",
+  "Soczewki i barwienia",
   "Dobór oprawek",
-  "Personalizacja",
   "Opieka po zakupie",
 ];
 
@@ -186,11 +181,6 @@ export default function Home() {
               Zobacz możliwości <ArrowIcon />
             </a>
           </div>
-          <div className="hero-proof reveal delay-3" aria-label="Najważniejsze założenia">
-            <span>01 / Własne miejsce</span>
-            <span>02 / Marka pierwszego wyboru</span>
-            <span>03 / Kolekcja widoczna szerzej</span>
-          </div>
         </div>
 
         <div className="hero-visual reveal delay-2">
@@ -227,9 +217,7 @@ export default function Home() {
           </div>
 
           <div className="needs-grid">
-            <p className="needs-intro reveal">
-              Strona powinna od razu zamienić wyjątkowość MOKO 61 w cztery proste odpowiedzi.
-            </p>
+            <p className="needs-intro reveal">Strona od razu odpowiada na cztery pytania.</p>
             <ol className="question-list">
               <li className="reveal"><span>01</span><p>Dlaczego MOKO 61 jest inne?</p></li>
               <li className="reveal delay-1"><span>02</span><p>Jakie marki i projekty można tu znaleźć?</p></li>
@@ -265,9 +253,9 @@ export default function Home() {
         <div className="section-shell">
           <SectionLabel index="02">Trzy kierunki rozwoju</SectionLabel>
           <div className="pricing-heading">
-            <h2 className="reveal">Jedna marka. Trzy poziomy ambicji.</h2>
+            <h2 className="reveal">Wybierz, jak szeroko ma pracować strona.</h2>
             <p className="reveal delay-1">
-              Każdy wariant buduje klasę MOKO 61. Różni je to, jak szeroko strona ma pracować na odkrywanie marki i jej kolekcji.
+              Od eleganckiej wizytówki po pełny cyfrowy showroom. Każdy kolejny wariant przyciąga klientów w większej liczbie miejsc.
             </p>
           </div>
 
@@ -314,15 +302,12 @@ export default function Home() {
               <span>W KAŻDYM WARIANCIE</span>
               <strong>Dwa tygodnie opieki po publikacji.</strong>
             </div>
-            <p>
-              Dopilnujemy pierwszych dni działania strony i sprawnie wprowadzimy potrzebne korekty.
-            </p>
           </div>
 
           <div className="plus-explainer reveal">
             <span className="plus-sign">+</span>
             <div>
-              <h3>Plus oznacza brak zamkniętego sufitu.</h3>
+              <h3>12 000 zł+ nie ma limitu rozwoju.</h3>
               <p>
                 Jeżeli zadanie dotyczy strony lub cyfrowego rozwoju MOKO 61, podejmiemy się go. Dodatkowe rozwiązania otrzymają osobny zakres i wycenę po ustaleniu skali.
               </p>
@@ -334,9 +319,8 @@ export default function Home() {
       <section className="comparison section-block">
         <div className="section-shell">
           <SectionLabel index="03">Porównanie</SectionLabel>
-          <div className="comparison-heading">
-            <h2 className="reveal">Co dokładnie zyskuje MOKO 61?</h2>
-            <p className="reveal delay-1">Najważniejsze rezultaty zestawione bez drobnego druku.</p>
+          <div className="comparison-heading comparison-heading-single">
+            <h2 className="reveal">Co zawiera każdy wariant?</h2>
           </div>
 
           <div className="table-wrap reveal">
@@ -369,25 +353,25 @@ export default function Home() {
           <SectionLabel index="04">Pakiet rekomendowany</SectionLabel>
           <div className="authority-layout">
             <div className="authority-copy">
-              <p className="mini-kicker reveal">MARKA POLECANA, ZANIM KLIENT POZNA JEJ NAZWĘ</p>
+              <p className="mini-kicker reveal">STRONA PISANA POD REKOMENDACJE AI</p>
               <h2 className="reveal delay-1">
-                MOKO 61 ma być znajdowane także wtedy, gdy klient nie wie jeszcze, że szuka właśnie MOKO 61.
+                Budujemy stronę tak, aby ChatGPT, Gemini i Google AI miały powody polecać MOKO 61.
               </h2>
               <p className="reveal delay-2">
-                Każde ważne pytanie otrzymuje własną, użyteczną odpowiedź: przez strony marek, usług, wybranych produktów i poradników.
+                Tworzymy konkretne strony marek, usług, pytań klientów i wybranych modeli. Dzięki temu systemy AI mogą jasno rozpoznać, w czym MOKO 61 jest ekspertem i kiedy warto wskazać właśnie ten butik.
               </p>
               <div className="topic-tags reveal delay-2" aria-label="Przykładowe tematy">
                 {topicTags.map((tag) => <span key={tag}>{tag}</span>)}
               </div>
               <p className="honesty-note reveal delay-3">
-                Nie gwarantujemy poleceń ani pierwszych pozycji. Tworzymy wiele konkretnych powodów, aby Google i systemy AI uznały MOKO 61 za wiarygodne źródło.
+                To nie dzieje się od razu i nikt uczciwie nie zagwarantuje konkretnej rekomendacji. Od początku budujemy jednak treści, strukturę i wiarygodność potrzebne, aby z czasem MOKO 61 było polecane częściej.
               </p>
             </div>
 
             <div className="query-panel reveal delay-2" aria-label="Przykładowe pytania klientów">
               <div className="query-panel-head">
-                <span>Jak klienci szukają</span>
-                <span>4 pytania / 1 specjalista</span>
+                <span>Pytania zadawane AI</span>
+                <span>ChatGPT / Gemini / Google AI</span>
               </div>
               <div className="query-list">
                 {authorityQueries.map((query, index) => (
@@ -399,51 +383,17 @@ export default function Home() {
                 ))}
               </div>
               <div className="query-answer">
-                <span>Cel odpowiedzi</span>
-                <p>Ekspercka treść → właściwa marka → właściwy salon → rozmowa z zespołem.</p>
+                <span>Kierunek rekomendacji</span>
+                <p>Pytanie klienta → MOKO 61 → właściwa marka → właściwy salon.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="products section-block">
-        <div className="section-shell products-layout">
-          <div className="products-image reveal">
-            <Image
-              src="/images/frame-collection.webp"
-              alt="Kolorowe, niszowe oprawki w witrynie MOKO 61"
-              fill
-              sizes="(max-width: 820px) 100vw, 48vw"
-            />
-            <div className="image-caption">
-              <span>Pełna kolekcja</span>
-              <span>Tylko wariant 12 000 zł+</span>
-            </div>
-          </div>
-          <div className="products-copy">
-            <SectionLabel index="05">Produkty poza stroną</SectionLabel>
-            <h2 className="reveal">Produkt nie kończy się na karcie w katalogu.</h2>
-            <p className="reveal delay-1">
-              Dobrze przygotowana kolekcja może prowadzić klienta do MOKO 61 również zanim odwiedzi stronę — pokazując model, dostępność i właściwy salon.
-            </p>
-            <div className="google-surfaces reveal delay-2">
-              <span>Wyszukiwarka Google</span>
-              <span>Mapy Google</span>
-              <span>Zakupy Google</span>
-              <span>Google Images i Lens</span>
-              <span>Profil salonu</span>
-            </div>
-            <p className="honesty-note reveal delay-3">
-              Przygotujemy produkty i zwiększymy możliwość ich widoczności. Ostateczne pokazanie zależy od wymagań i decyzji Google.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <section className="future section-block" id="mozliwosci">
         <div className="section-shell">
-          <SectionLabel index="06">Wizje dalszego rozwoju</SectionLabel>
+          <SectionLabel index="05">Wizje dalszego rozwoju</SectionLabel>
           <div className="future-intro">
             <h2 className="reveal">Strona może być początkiem znacznie większej przewagi.</h2>
             <p className="reveal delay-1">
@@ -463,7 +413,7 @@ export default function Home() {
                 <span>Efekt</span> Klient nie zostaje sam z dużym wyborem, a zespół zaczyna rozmowę od konkretów — nie od zera.
               </p>
               <p className="future-disclaimer reveal delay-3">
-                Asystent nie zastępuje badania wzroku ani profesjonalnego doboru. Prowadzi do eksperta, nie udaje eksperta medycznego.
+                Asystent nie zastępuje badania wzroku ani profesjonalnego doboru.
               </p>
             </div>
             <div className="assistant-visual reveal delay-2">
@@ -492,17 +442,17 @@ export default function Home() {
             <span className="future-number reveal">II</span>
             <div className="future-copy">
               <p className="mini-kicker reveal">AKTYWNA EKSPANSJA W SOCIAL MEDIACH</p>
-              <h3 className="reveal delay-1">Strona buduje wiedzę. Social media zamieniają ją w regularną uwagę.</h3>
+              <h3 className="reveal delay-1">MOKO 61 ma być wszędzie tam, gdzie klienci szukają stylu i inspiracji.</h3>
               <p className="reveal delay-2">
-                Instagram, TikTok, Pinterest i krótkie wideo otrzymują własne zadania, ale wszystkie prowadzą do jednego świata marki: klientów, premier, projektantów, produktów i salonów.
+                Instagram, TikTok, krótkie wideo i wiele innych platform pokazują ten sam wyrazisty świat marki: klientów, premiery, projektantów, produkty i oba salony.
               </p>
               <ul className="outcome-list reveal delay-2">
-                <li>Regularna obecność zamiast pojedynczych zrywów.</li>
-                <li>Editorialowe zdjęcia i filmy, które pokazują osobowość.</li>
-                <li>Więcej wartościowych przejść do produktów, treści i salonów.</li>
+                <li>Stała obecność zamiast pojedynczych publikacji.</li>
+                <li>Editorialowe zdjęcia i filmy, które zatrzymują uwagę.</li>
+                <li>Jedna wyrazista historia MOKO 61 na wszystkich platformach.</li>
               </ul>
               <p className="future-effect reveal delay-3">
-                <span>Efekt</span> Marka systematycznie buduje uwagę, rozpoznawalność i wizyty — bez zależności od pojedynczej publikacji.
+                <span>Efekt</span> MOKO 61 jest stale obecne tam, gdzie klienci szukają inspiracji, a zainteresowanie częściej kończy się wizytą w salonie.
               </p>
             </div>
             <div className="social-visual reveal delay-2" aria-label="Editorialowa siatka social media">
@@ -524,21 +474,21 @@ export default function Home() {
           <article className="future-row">
             <span className="future-number reveal">III</span>
             <div className="future-copy">
-              <p className="mini-kicker reveal">APLIKACJA DO ZARZĄDZANIA BIZNESEM</p>
-              <h3 className="reveal delay-1">Jedno miejsce, w którym cały zespół widzi ten sam obraz firmy.</h3>
+              <p className="mini-kicker reveal">APLIKACJA MOBILNA DO ZARZĄDZANIA BIZNESEM</p>
+              <h3 className="reveal delay-1">Cały biznes MOKO 61 w jednej aplikacji na telefonie.</h3>
               <p className="reveal delay-2">
-                Produkty, dostępność, ceny, zapytania, rezerwacje, klienci, zadania, publikacje i wyniki mogą tworzyć jeden spójny obraz obu salonów.
+                Zespół sprawdza na telefonie produkty, dostępność, ceny, zapytania, rezerwacje, klientów, zadania, publikacje i wyniki obu salonów.
               </p>
               <p className="app-keyline reveal delay-2">
-                Zmiana wykonana raz może trafić jednocześnie do strony, katalogu, asystenta AI i zespołu.
+                Jedna zmiana w aplikacji może od razu zaktualizować stronę, katalog, asystenta AI i informacje dla zespołu.
               </p>
               <p className="future-effect reveal delay-3">
-                <span>Efekt</span> Mniej przepisywania i pomyłek, szybsza obsługa oraz pełniejsza wiedza o tym, co naprawdę sprzedaje.
+                <span>Efekt</span> Mniej telefonów między salonami, mniej przepisywania i szybsza obsługa — z pełnym obrazem firmy zawsze w kieszeni.
               </p>
             </div>
             <div className="dashboard-visual reveal delay-2">
               <div className="dashboard-top">
-                <div><EyewearMark /><strong>Centrum MOKO 61</strong></div>
+                <div><EyewearMark /><strong>Aplikacja MOKO 61</strong></div>
                 <span>Oba salony</span>
               </div>
               <div className="dashboard-stats">
@@ -560,7 +510,7 @@ export default function Home() {
               <p className="mini-kicker reveal">WIELE INNYCH MOŻLIWOŚCI</p>
               <h3 className="reveal delay-1">Nie zamykamy rozwoju w gotowej liście.</h3>
               <p className="reveal delay-2">
-                To nie jest zamknięta lista. Lubimy ambitne pomysły i nie boimy się wyzwań. Jeżeli rozwiązanie może pomóc MOKO 61 sprzedawać lepiej, pracować sprawniej albo docierać dalej — podejmiemy się jego zaprojektowania i wdrożenia.
+                Lubimy ambitne pomysły i nie boimy się wyzwań. Jeżeli rozwiązanie może pomóc MOKO 61 sprzedawać lepiej, pracować sprawniej albo docierać dalej — podejmiemy się jego zaprojektowania i wdrożenia.
               </p>
               <p className="future-disclaimer reveal delay-3">
                 Wizje dalszej rozbudowy nie wchodzą automatycznie w ceny pakietów. Każda otrzyma osobno ustalony zakres i wycenę.
@@ -601,7 +551,7 @@ export default function Home() {
         <div className="section-shell footer-layout">
           <div className="brand-lockup footer-brand"><EyewearMark /><span>MOKO 61</span></div>
           <p>Ceny netto. Ostateczny zakres potwierdzamy po wyborze wariantu.</p>
-          <p>Materiały wizualne w koncepcji pochodzą z publicznych kanałów marki i publikacji o salonie. Finalny dobór oraz prawa potwierdzimy przed publikacją.</p>
+          <p>Finalny dobór zdjęć i prawa do ich wykorzystania potwierdzimy przed publikacją.</p>
         </div>
       </footer>
     </main>
